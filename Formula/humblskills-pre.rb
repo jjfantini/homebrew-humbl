@@ -5,21 +5,21 @@
 class HumblskillsPre < Formula
   desc "Pre-release (develop) build of humblskills. Does not replace the stable formula."
   homepage "https://github.com/jjfantini/humblSKILLS"
-  version "2.60.0-pre"
+  version "2.61.0-pre"
   license "CC-BY-4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0-pre/humblskills_2.60.0-pre_macos_amd64.tar.gz"
-      sha256 "81323fb20a1c161f340027e6b10680dbe689498e92ec9c90bd4d6be2eedf2030"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0-pre/humblskills_2.61.0-pre_macos_amd64.tar.gz"
+      sha256 "7de7ea9efe221aaf04d966280c7cae7cab39af91c9ae729220b4cea05f296e99"
 
       define_method(:install) do
         bin.install "humblskills"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0-pre/humblskills_2.60.0-pre_macos_arm64.tar.gz"
-      sha256 "2d858933848c99bd0796cbd1c388c8558af4c3e3c8863eb9b02a62f7cc93604a"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0-pre/humblskills_2.61.0-pre_macos_arm64.tar.gz"
+      sha256 "504f191c087916ad7cb949180860dac4574ae267df3f12412ff7295c4ff2feec"
 
       define_method(:install) do
         bin.install "humblskills"
@@ -29,15 +29,15 @@ class HumblskillsPre < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0-pre/humblskills_2.60.0-pre_linux_amd64.tar.gz"
-      sha256 "ef9aba7d31a9902b9ddeffb9ff9117a17dc5da31575d0c6d557b740f97363d35"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0-pre/humblskills_2.61.0-pre_linux_amd64.tar.gz"
+      sha256 "c978460f3243fdfcf2c030111d1af8e24ec0c7c951684b8e8df29ae23f041efe"
       define_method(:install) do
         bin.install "humblskills"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0-pre/humblskills_2.60.0-pre_linux_arm64.tar.gz"
-      sha256 "307247d5e0199ec46c1af661a272b4074bccd21a8fd7ca32e6278fb6eb1538e4"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0-pre/humblskills_2.61.0-pre_linux_arm64.tar.gz"
+      sha256 "4a14d5a98ecd2a38eaf6c1673680e15e5b450919cb11e08d200a9d2c699beff5"
       define_method(:install) do
         bin.install "humblskills"
       end
