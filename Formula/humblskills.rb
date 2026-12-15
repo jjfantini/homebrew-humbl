@@ -5,21 +5,21 @@
 class Humblskills < Formula
   desc "Install agentskills.io-format skills into Claude Code, Cursor, and friends."
   homepage "https://github.com/jjfantini/humblSKILLS"
-  version "2.60.0"
+  version "2.61.0"
   license "CC-BY-4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0/humblskills_2.60.0_macos_amd64.tar.gz"
-      sha256 "24801718614b25a3b2b9af64bd6d4ed1fdb2bbf80c9e984c4bd7704eb93909b0"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0/humblskills_2.61.0_macos_amd64.tar.gz"
+      sha256 "e6fdd76eb444db0b9f1a7e00f2fd99e20a1c88b6a12a62e398d44309148e4c45"
 
       define_method(:install) do
         bin.install "humblskills"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0/humblskills_2.60.0_macos_arm64.tar.gz"
-      sha256 "6f8a52b324e8598222c0615e8f0882169d27e5b6f8934e09308b0063321ef37b"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0/humblskills_2.61.0_macos_arm64.tar.gz"
+      sha256 "6fc88e0756e1d6b713741a632c2d71c6383b51200ac734587bafb59efa1a01e6"
 
       define_method(:install) do
         bin.install "humblskills"
@@ -29,15 +29,15 @@ class Humblskills < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0/humblskills_2.60.0_linux_amd64.tar.gz"
-      sha256 "e231394afedbc606ccde71c22874a9666e24794a7e8dd93eb7c89b29983c1232"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0/humblskills_2.61.0_linux_amd64.tar.gz"
+      sha256 "820eeced3d79b1c7538fba1cbef3ce3fab55727a9cc8086cb9044cf41c847534"
       define_method(:install) do
         bin.install "humblskills"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.60.0/humblskills_2.60.0_linux_arm64.tar.gz"
-      sha256 "22b0132233e1ddd75ce6912e6a9d8cb1d0c844dacbb5e7e847bc042e22b2ef57"
+      url "https://github.com/jjfantini/humblSKILLS/releases/download/v2.61.0/humblskills_2.61.0_linux_arm64.tar.gz"
+      sha256 "28bf186dd5e10eac584897d38886591600f79174d65485fabc19fae51b7afb62"
       define_method(:install) do
         bin.install "humblskills"
       end
